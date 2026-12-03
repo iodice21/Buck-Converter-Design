@@ -47,13 +47,6 @@ Repository relativa alla progettazione, simulazione in PLECS, dimensionamento de
 * **Anello Aperto e Taratura del Compensatore:** Confronta il controllo in anello aperto in Voltage Mode e Peak Current Mode (Iref = 3.668 A), individua il polo dominante intorno a 6.062 Hz tramite analisi in PLECS e progetta un compensatore di Tipo II (PI con kp = 0.0376, ki = 1432.1 più polo ad alta frequenza a fs/2, omega_pc = 314.159 rad/s).
 * **Stabilità del Loop:** Ottiene una frequenza di attraversamento fc di circa 601.5 Hz (nel range richiesto 500-700 Hz), margine di fase di 89.25 deg (> 45 deg) e margine di guadagno di circa 24.8 dB (> 10 dB).
 
-### Struttura della Repository
-```text
-├── docs/                # Report di progettazione e controllo in anello chiuso
-├── models/              # Modelli circuitali PLECS
-├── scripts/             # Script MATLAB per il dimensionamento magnetico
-└── README.md            # Documentazione del progetto
-
 ### Repository Structure
 ```text
 ├── docs/                # Design and closed-loop control reports
